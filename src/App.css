@@ -1,0 +1,232 @@
+ HEADER 
+/* כפתורי הניווט בהדר */
+.nav-btn {
+  padding: 10px 70px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #111;
+  background-color: #2e86c1;
+  transition: background .2s, color .2s, box-shadow .2s; /* שיהיה חלק */
+}
+/* מה קורה כששמים עכבר על הכפתורים שמשנים עמוד */
+
+.nav-btn:hover {
+  color: yellow;
+  background: rgba(148, 140, 140, 0.25);
+  box-shadow: 0 2px 7px rgba(0,0,0,.15);
+}
+
+/* כפתור בעמוד הנבחר */
+.nav-btn--active {
+  background: rgba(255,255,255,.85);
+  font-weight: 700;
+  box-shadow: 0 2px 7px rgba(0,0,0,.15);
+}
+
+
+/* הלוגו למעלה */
+.sitelogo {
+  display: inline-block;    /* שיהיה קופסה */
+  padding: 15px 60px;       /* רווחים פנימיים */
+  background: #2e86c1;      /* צבע כחול לרקע */
+  color: #000000;           /* צבע טקסט */
+  border-radius: 8px;       /* פינות מעוגלות */
+  font-weight: 700;         /* שיהיה מודגש */
+  font-size: 28px;          /* גודל טקסט די גדול */
+  box-shadow: 0 2px 6px rgba(0,0,0,.2); /* צל קטן מתחת */
+}
+
+/*  FOOTER  */
+footer {
+  background: #a4c7e3;      /* צבע רקע פשוט לפוטר */
+}
+
+/*  MOVIE INFO  */
+/* פריסה של כל עמוד הסרט */
+.moviePage {
+  display: flex;            /* שימוש בפלקס */
+  justify-content: center;  /* שיהיה במרכז */
+  margin: 20px;             /* רווח מסביב */
+}
+
+.movieBox {
+  max-width: 600px;         /* מקסימום רוחב */
+  text-align: center;       /* טקסט באמצע */
+}
+
+.movieImg {
+  max-width: 100%;          /* שהתמונה לא תצא מהמסגרת */
+  max-height: 380px;        /* גובה מקסימום */
+  margin-bottom: 15px;      /* רווח מתחת */
+}
+
+.movieTitle {
+  margin-bottom: 10px;      /* רווח מתחת לכותרת */
+}
+
+.movieInfoList {
+  list-style: none;         /* בלי עיגולים ברשימה */
+  padding: 0;               /* מוריד רווח פנימי */
+  margin-bottom: 15px;      /* רווח מתחת */
+}
+
+.moviePlot {
+  font-size: 16px;          /* גודל טקסט רגיל */
+  line-height: 1.4;         /* גובה שורה */
+  margin-bottom: 20px;      /* רווח מתחת */
+}
+
+/*  HOME  */
+
+/* הקונטיינר של עמוד הבית */
+.homeWrap {
+  max-width: 1100px;        /* מקסימום רוחב */
+  margin: 0 auto;           /* באמצע המסך */
+  padding: 16px;            /* רווח פנימי */
+}
+
+/* כותרת */
+.homeTitle {
+  margin: 12px 0 16px;
+  text-align: center;       /* באמצע */
+  color: #154360;           /* כחול כהה */
+}
+
+/* טופס חיפוש */
+.searchForm {
+  display: flex;
+  justify-content: center;  /* באמצע */
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+/* שדה החיפוש */
+.inputText {
+  flex: 1;
+  max-width: 500px;
+  padding: 10px 12px;
+  border: 2px solid #3498db;   /* כחול */
+  border-radius: 6px;
+  outline: none;
+  font-size: 16px;
+}
+.inputText:focus {
+  border-color: #06263c;       /* כחול כהה יותר כשלוחצים על זה */
+  box-shadow: 0 0 4px #85c1e9; /* זוהר תכלת */
+}
+
+
+/* כטוענים טקסט למצבים שונים */
+.statusText   { color: #d12; margin: 8px 0; } /* טקסט טעינה */
+.statusError  { color: #d12; margin: 8px 0; } /* טקסט שגיאה */
+.statusEmpty  { color: #555; margin: 8px 0; } /* טקסט כשאין תוצאות */
+.default  { color: #777; margin: 0 0 8px; } /* טקסט לדוגמאות ברירת מחדל */
+
+/*  MOVIES GRID  */
+
+/* פריסת כל הכרטיסים */
+.moviesArea {
+  display: grid;                         /* גריד */
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); /* כמה שנכנס בשורה */
+  gap: 16px;                             /* רווח בין הכרטיסים */
+}
+
+/* כרטיס בודד */
+.movieCard {
+  border: 1px solid #e5e5e5;             /* גבול אפור */
+  border-radius: 8px;                    /* פינות עגולות */
+  overflow: hidden;                      /* שלא יגלוש */
+  background: #fff;                      /* רקע לבן */
+  display: flex;                         /* פריסה בפלקס */
+  flex-direction: column;                /* טקסט ותמונה אחד מתחת לשני */
+}
+
+/*  מעטפת לתמונה לפוסטר */
+.imgpo {
+  position: relative;
+  width: 100%;                           /* מלא רוחב */
+  aspect-ratio: 2 / 3;                   /* יחס 2:3 */
+  background: #f3f3f3;                   /* רקע אפור בהיר */
+}
+
+.poster {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;                     /* שהתמונה תתאים בלי עיוות */
+}
+
+/* גוף הכרטיס (הטקסטים) */
+.info {
+  padding: 10px 12px;                    /* רווח פנימי */
+  display: flex;                         /* טקסטים אחד מתחת לשני */
+  flex-direction: column;
+  gap: 6px;                              /* רווחים ביניהם */
+}
+
+.title {
+  margin: 0;
+  font-size: 16px;                       /* גודל רגיל */
+  line-height: 1.3;
+  white-space: normal;                   /* שורות רגילות */
+  word-break: keep-all;                  /* לא לשבור כל אות */
+}
+
+.movieYear {
+  color: #666;                           /* צבע אפור */
+  font-size: 14px;                       /* טקסט קטן יותר */
+}
+
+/*  כל כפתורים חוץ מהheader */
+.myButton {
+  padding: 10px 20px;
+  background: #3498db;   /* כחול */
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none; 
+  /* transition: background 0.3s; */
+}
+/* כשהעכבר מעל הכפתור */
+.myButton:hover {
+  background: #a1c0d4;   /* כחול כהה יותר */
+}
+
+/*  ABOUT  */
+/* הכלליות */
+.aboutMyPage {
+  /*  שהטקסטים יהיו באמצע ולא יצמד לימין או לשמאל */
+  max-width: 800px; 
+  margin: 0 auto;
+  padding: 16px;
+  /* text-align: right; שמירה על ימין–שמאל */
+}
+/* הכותרת הראשית */
+.aboutMyPage h2 {
+  margin-bottom: 20px;
+  text-align: center;       /* הכותרת באמצע */
+  font-size: 50px;
+  color: #154360;           /* כחול כהה */
+}
+
+/* .aboutinformation {
+  margin-bottom: 16px;
+} */
+/* הכותרות של כל פסקה */
+.aboutinformation h4 {
+  margin-bottom: 6px;
+  font-size: xx-large;
+  color: #1b71aa;           /* כחול רגיל */
+}
+/* הטקסט בתוך הפסקאות */
+.aboutinformation p,
+.aboutinformation li {
+  font-size: medium;
+  line-height: 1.5;
+  color: #06385a;           /* צבע לטקסטים */
+}
+
+
